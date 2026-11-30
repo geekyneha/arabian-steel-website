@@ -42,8 +42,17 @@ button { cursor: pointer; }
 .placeholder { border: 1px solid var(--color-line); padding: 38px; color: var(--color-muted); background: #fff; }
 .reveal { opacity: 0; transform: translateY(24px); transition: opacity 650ms var(--ease), transform 650ms var(--ease); }
 .reveal.is-visible { opacity: 1; transform: translateY(0); }
-.skip-link { position: fixed; z-index: 99; top: 8px; left: 8px; transform: translateY(-150%); padding: 12px 16px; background: #fff; color: #080808; }
+.skip-link { position: fixed; z-index: 99; top: 8px; inset-inline-start: 8px; transform: translateY(-150%); padding: 12px 16px; background: #fff; color: #080808; }
 .skip-link:focus { transform: translateY(0); }
+html[dir="rtl"] { direction: rtl; }
+html[lang="ar"] body,
+html[lang="ar"] body button,
+html[lang="ar"] body input,
+html[lang="ar"] body select,
+html[lang="ar"] body textarea { font-family: "Noto Sans Arabic", Tahoma, Arial, sans-serif; }
+html[lang="ar"] h1,
+html[lang="ar"] h2,
+html[lang="ar"] h3 { font-family: "Noto Sans Arabic", Tahoma, Arial, sans-serif; letter-spacing: 0; }
 
 @media (max-width: 760px) {
   .section-heading { grid-template-columns: 1fr; gap: 22px; margin-bottom: 38px; }
