@@ -1,5 +1,5 @@
 .overview { display: grid; grid-template-columns: 1.1fr 0.75fr; gap: 48px 10%; padding-block: var(--section-space); }
-.overview h2 { margin: 0; font-size: clamp(2.45rem, 4vw, 4rem); }
+.overview h2 { margin: 0; font-size: clamp(2.1rem, 3.5vw, 3.4rem); }
 .overview h2 span { color: #999; }
 .overviewCopy { align-self: end; }
 .overviewCopy .lead { color: #222; }
@@ -9,23 +9,29 @@
 .imageBand > span { position: absolute; inset-inline-end: var(--gutter); bottom: 24px; color: #fff; font-size: 0.61rem; letter-spacing: 0.1em; text-transform: uppercase; }
 .imageBand > span span { padding-inline: 5px; }
 .direction { background: #fff; }
-.tabs { display: flex; gap: 28px; border-bottom: 1px solid var(--color-line); }
-.tabs a { position: relative; padding: 14px 0; color: #777; font-size: 0.75rem; }
-.tabs a.on { color: var(--color-blue); }
-.tabs a.on::after { position: absolute; inset-inline: 0; bottom: -1px; height: 2px; background: var(--color-blue); content: ""; }
+.tabs { display: flex; flex-wrap: wrap; gap: 8px 28px; border-bottom: 1px solid var(--color-line); }
+.tabs button { position: relative; border: 0; padding: 14px 0; background: transparent; color: #555; font: 500 0.92rem/1.4 var(--font-body); }
+.tabs button.on { color: var(--color-blue); }
+.tabs button.on::after { position: absolute; inset-inline: 0; bottom: -1px; height: 2px; background: var(--color-blue); content: ""; }
+.tabs button:focus-visible { outline-offset: 3px; }
 .statement { display: grid; grid-template-columns: 120px 1fr; gap: 30px; padding-block: 54px 10px; }
 .statement > span { color: #999; font-size: 0.68rem; }
 .statement h3 { margin-bottom: 20px; font-size: clamp(1.7rem, 2.8vw, 2.6rem); }
-.statement p { max-width: 800px; color: #555; font-family: var(--font-heading); font-size: clamp(1.2rem, 2.2vw, 2rem); line-height: 1.5; }
+.statement p { max-width: 800px; color: #555; font-family: var(--font-heading); font-size: clamp(1.05rem, 1.4vw, 1.35rem); line-height: 1.65; }
+.valuesPanel ul { display: grid; grid-template-columns: 1fr 1fr; gap: 20px 30px; margin: 0; padding: 0; list-style: none; }
+.valuesPanel li { border-top: 1px solid var(--color-line); padding-top: 15px; }
+.valuesPanel li strong { color: var(--color-blue); font-size: 1rem; }
+.valuesPanel li p { margin: 8px 0 0; font-family: var(--font-body); font-size: 0.95rem; line-height: 1.7; }
 .registeredInner { display: grid; grid-template-columns: 0.9fr 1.1fr; gap: 10%; }
-.registered h2 { font-size: clamp(1.9rem, 3vw, 2.7rem); }
+.registered h2 { font-size: clamp(1.8rem, 2.8vw, 2.4rem); }
 .registered .eyebrow { color: #aaa; }
 .details { display: grid; grid-template-columns: 1fr 1fr; align-content: center; gap: 30px 35px; }
 .details > div { border-top: 1px solid #444; padding-top: 15px; }
-.details span { color: #999; font-size: 0.63rem; letter-spacing: 0.1em; text-transform: uppercase; }
-.details p { margin: 11px 0 0; color: #fff; font-size: 0.79rem; }
+.details span { color: #bbb; font-size: 0.76rem; letter-spacing: 0.08em; text-transform: uppercase; }
+.details p { margin: 11px 0 0; color: #fff; font-size: 0.94rem; }
 @media (max-width: 720px) {
   .overview, .registeredInner { grid-template-columns: 1fr; gap: 32px; }
   .statement { grid-template-columns: 40px 1fr; gap: 16px; }
   .details { grid-template-columns: 1fr; }
+  .valuesPanel ul { grid-template-columns: 1fr; }
 }

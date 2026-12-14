@@ -6,12 +6,12 @@
 .cols { display: grid; grid-template-columns: 1.4fr 0.7fr 1fr 1.1fr; gap: clamp(30px, 5vw, 82px); padding-top: 50px; padding-bottom: 48px; }
 .cols section { display: flex; flex-direction: column; align-items: flex-start; }
 .cols h3 { margin-bottom: 19px; color: #fff; font-family: var(--font-body); font-size: 0.66rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; }
-.cols a:not(.wordmark) { margin: 0 0 9px; color: rgb(255 255 255 / 74%); font-size: 0.74rem; transition: color 160ms ease; }
+.cols a:not(.wordmark) { margin: 0 0 9px; color: rgb(255 255 255 / 82%); font-size: 0.86rem; transition: color 160ms ease; }
 .cols a:not(.wordmark):hover { color: #fff; }
-.cols p { max-width: 360px; color: rgb(255 255 255 / 74%); font-size: 0.75rem; line-height: 1.8; }
+.cols p { max-width: 360px; color: rgb(255 255 255 / 82%); font-size: 0.88rem; line-height: 1.8; }
 .wordmark { display: grid; gap: 8px; margin-bottom: 20px; font: 700 0.9rem/1 var(--font-heading); letter-spacing: 0.09em; }
 .wordmark span { color: rgb(255 255 255 / 72%); font: 500 0.58rem/1 var(--font-body); letter-spacing: 0.17em; }
-.legal { display: flex; min-height: 62px; align-items: center; justify-content: space-between; gap: 18px; border-top: 1px solid rgb(255 255 255 / 22%); color: rgb(255 255 255 / 70%); font-size: 0.64rem; }
+.legal { display: flex; min-height: 62px; align-items: center; justify-content: space-between; gap: 18px; border-top: 1px solid rgb(255 255 255 / 22%); color: rgb(255 255 255 / 78%); font-size: 0.78rem; }
 .legal a { color: #fff; }
 .legal a:hover { text-decoration: underline; }
 @media (max-width: 850px) {

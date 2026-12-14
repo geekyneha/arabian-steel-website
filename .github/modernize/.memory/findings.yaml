@@ -1,0 +1,17 @@
+version: 1
+findings:
+  - id: "npm-check-updates::c1b9210ad841"
+    skill: "npm-check-updates"
+    source: "npm-check-updates"
+    severity: "info"
+    title: "JavaScript/TypeScript dependency updates"
+    location: "(unknown)"
+    line: null
+    first_seen: "2026-12-14T12:09:19.516Z"
+    last_seen: "2026-12-14T12:09:19.516Z"
+    state: "new"
+    state_changed_at: "2026-12-14T12:09:19.516Z"
+    state_reason: ""
+    rationale: "/Users/nehakhan/Downloads/arabian-steel-website/.github/modernize/.memory/runs/20261214120818/javascript/js-assessment-report.md"
+    runs:
+      - "20261214120818"

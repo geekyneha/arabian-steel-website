@@ -3,7 +3,7 @@ import { Outlet } from "react-router-dom";
 import Header from "./Header";
 import Footer from "./Footer";
 import ScrollToTop from "./ScrollToTop";
-import ChatWidget from "@/components/chat/ChatWidget";
+import StickyContact from "@/components/common/StickyContact";
 import { useLanguage } from "@/context/LanguageContext";
 
 export default function Layout() {
@@ -18,7 +18,7 @@ export default function Layout() {
         </Suspense>
       </main>
       <Footer />
-      <ChatWidget />
+      <StickyContact />
     </>
   );
 }

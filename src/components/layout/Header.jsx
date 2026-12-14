@@ -39,7 +39,7 @@ export default function Header() {
       <a className="skip-link" href="#main-content">{t("Skip to content")}</a>
       <div className={styles.meta}>
         <div className={`container ${styles.metaInner}`}>
-          <span>{t("Saudi Arabia")} <span aria-hidden="true">/</span> {t("Tarut")}</span>
+          <span>{t("Serving the MENA Region")}</span>
           <span>{t(COMPANY.fullName)}</span>
         </div>
       </div>
@@ -99,6 +99,7 @@ export default function Header() {
                 </div>
               </div>
             </div>
+            <NavLink to="/manufacturing" className={linkClass} onClick={closeMenu}>{t("Manufacturing")}</NavLink>
             <NavLink to="/projects" className={linkClass} onClick={closeMenu}>{t("Projects")}</NavLink>
             <NavLink to="/clients" className={linkClass} onClick={closeMenu}>{t("Clients")}</NavLink>
             <NavLink to="/career" className={linkClass} onClick={closeMenu}>{t("Careers")}</NavLink>

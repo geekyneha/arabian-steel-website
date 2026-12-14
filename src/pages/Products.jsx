@@ -2,20 +2,13 @@ import { ArrowUpRight } from "lucide-react";
 import { Link } from "react-router-dom";
 import PageBanner from "@/components/common/PageBanner";
 import { MAIN_PRODUCTS } from "@/data/products";
-import { IMAGES } from "@/data/imagery";
+import { IMAGES, PRODUCT_IMAGES } from "@/data/imagery";
 import useDocumentTitle from "@/hooks/useDocumentTitle";
 import useReveal from "@/hooks/useReveal";
 import { useLanguage } from "@/context/LanguageContext";
 import styles from "./Products.module.css";
 
-const productImages = {
-  structural: IMAGES.structure,
-  tanks: IMAGES.tanks,
-  skids: IMAGES.process,
-  "process-equipment": IMAGES.engineering,
-  "weld-overlay": IMAGES.workshop,
-  "plant-maintenance": IMAGES.maintenance,
-};
+const productImages = PRODUCT_IMAGES;
 
 export default function Products() {
   const { t } = useLanguage();
@@ -41,9 +34,7 @@ export default function Products() {
                 <span className="eyebrow">{t("Division")} 0{index + 1}</span>
                 <h2>{t(product.title)}</h2>
                 <p className="lead">{t(product.summary)}</p>
-                <ul>
-                  {product.items.map((item) => <li key={item}>{t(item)}</li>)}
-                </ul>
+                <ul>{product.items.map((item) => <li key={item}>{t(item)}</li>)}</ul>
                 <Link to={`/products/${product.id}`} className="text-link">{t("Explore this capability")} <ArrowUpRight aria-hidden="true" /></Link>
               </div>
             </article>

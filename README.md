@@ -10,14 +10,16 @@ npm run dev      # http://localhost:5173
 npm run build    # production build in dist/
 npm run preview  # serve the build locally
 npm run lint
+npm test
 ```
+
+The canonical production origin is `https://www.arabiansteelco.com`. The production build emits an absolute-URL `sitemap.xml` and a matching sitemap reference in `robots.txt`; if `VITE_SITE_URL` is set, it must match that canonical origin.
 
 ## Structure
 
 ```text
 src/
   components/
-    chat/       Chat preview
     common/     Page banners, breadcrumbs, product search results
     home/       Homepage hero
     layout/     Header, responsive navigation, footer, layout
@@ -28,6 +30,6 @@ src/
   styles/       Global tokens and shared styles
 ```
 
-Company and product information is maintained in `src/data/company.js` and `src/data/products.js`. Project profiles, client names/logos, current vacancies, and confirmed email/telephone details are intentionally not invented; add them when approved information is available. The industrial photographs are representative imagery served from Unsplash and are labelled as illustrative where shown.
+Company and product information is maintained in `src/data/company.js` and `src/data/products.js`. Project profiles, client names/logos, and current vacancies are maintained from approved company information. The industrial photographs are local, representative imagery and are labelled as illustrative where shown.
 
-The contact form performs browser-side validation only; it does not transmit submissions until a backend is connected. The chat is a local preview. Static hosting must rewrite client-side routes to `index.html` (for example, Netlify: `/* /index.html 200`).
+The contact form posts to the Vercel serverless endpoint in `api/contact.js`, which sends validated enquiries to `sales@arabiansteelco.com` through Resend. Before deploying, configure `RESEND_API_KEY` and `CONTACT_FROM_EMAIL` as Vercel environment variables and verify the sender domain in Resend. The API key must remain server-side and must never be prefixed with `VITE_`. The endpoint has server-side validation, a honeypot and a delivery timeout; configure Vercel Firewall rate limiting before making the public form widely available. `vercel.json` configures SPA route fallback and baseline security headers for Vercel deployment.

@@ -3,14 +3,15 @@ import { Link, useParams } from "react-router-dom";
 import PageBanner from "@/components/common/PageBanner";
 import ProductSidebar from "@/components/products/ProductSidebar";
 import { getProductById, MAIN_PRODUCTS, SKID_PRODUCTS } from "@/data/products";
-import { IMAGES } from "@/data/imagery";
+import { IMAGES, PRODUCT_IMAGES } from "@/data/imagery";
 import useDocumentTitle from "@/hooks/useDocumentTitle";
 import useReveal from "@/hooks/useReveal";
 import { useLanguage } from "@/context/LanguageContext";
 import NotFound from "./NotFound";
 import styles from "./ProductDetail.module.css";
 
-const productImages = {
+const productImages = PRODUCT_IMAGES;
+const bannerImages = {
   structural: IMAGES.structure,
   tanks: IMAGES.tanks,
   skids: IMAGES.process,
@@ -24,7 +25,7 @@ export default function ProductDetail() {
   const { productId } = useParams();
   const product = getProductById(productId);
   const reveal = useReveal();
-  useDocumentTitle(product?.title);
+  useDocumentTitle(product?.title ?? "Page not found");
   if (!product) return <NotFound />;
 
   const trail = [{ label: "Products & Services", to: "/products" }];
@@ -36,7 +37,7 @@ export default function ProductDetail() {
 
   return (
     <>
-      <PageBanner title={product.title} trail={trail} image={productImages[rootProduct.id]} eyebrow={product.subtitle} />
+      <PageBanner title={product.title} trail={trail} image={bannerImages[rootProduct.id] ?? IMAGES.process} eyebrow={product.subtitle} />
       <section className={`container ${styles.overview} ${reveal.className}`} ref={reveal.ref}>
         <ProductSidebar product={product} />
         <div className={styles.content}>

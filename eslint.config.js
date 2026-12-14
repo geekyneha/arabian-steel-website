@@ -18,5 +18,6 @@ export default [
       "react/prop-types": "off",
     },
   },
+  { files: ["api/**/*.js", "test/**/*.js"], languageOptions: { globals: globals.node } },
   { files: ["*.config.js"], languageOptions: { globals: globals.node } },
 ];

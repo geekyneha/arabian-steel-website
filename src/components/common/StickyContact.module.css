@@ -1,0 +1,10 @@
+.contact { position: fixed; z-index: 25; right: 22px; bottom: 22px; display: flex; flex-direction: column; gap: 10px; }
+.button { display: inline-flex; width: 56px; height: 56px; flex: 0 0 56px; align-items: center; justify-content: center; border: 0; border-radius: 50%; padding: 0; color: #fff; box-shadow: 0 6px 20px rgb(23 43 59 / 24%); transition: transform 160ms ease, filter 160ms ease; }
+.button:hover { transform: translateY(-2px); filter: brightness(1.05); }
+.button svg { width: 18px; height: 18px; }
+.call { background: var(--color-navy); }
+.whatsapp { background: #167447; }
+@media (max-width: 480px) {
+  .contact { right: 14px; bottom: 14px; flex-direction: row; gap: 8px; }
+  .button { width: 44px; height: 44px; flex-basis: 44px; }
+}

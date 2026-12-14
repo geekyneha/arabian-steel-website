@@ -1,18 +1,11 @@
 import { Link } from "react-router-dom";
 import { ArrowUpRight } from "lucide-react";
 import { getProductById } from "@/data/products";
-import { IMAGES } from "@/data/imagery";
+import { PRODUCT_IMAGES } from "@/data/imagery";
 import { useLanguage } from "@/context/LanguageContext";
 import styles from "./ProductGrid.module.css";
 
-const productImages = {
-  structural: IMAGES.structure,
-  tanks: IMAGES.tanks,
-  skids: IMAGES.process,
-  "process-equipment": IMAGES.engineering,
-  "weld-overlay": IMAGES.workshop,
-  "plant-maintenance": IMAGES.maintenance,
-};
+const productImages = PRODUCT_IMAGES;
 
 export default function ProductGrid({ products }) {
   const { t } = useLanguage();

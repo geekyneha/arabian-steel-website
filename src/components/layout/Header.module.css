@@ -29,7 +29,7 @@
 .menuList a > svg { width: 13px; height: 13px; opacity: 0; transition: opacity 160ms ease, transform 160ms ease; }
 .menuList a:hover > svg { opacity: 1; transform: translate(2px, -2px); }
 .menuNumber { color: #aaa; font-size: 0.59rem; }
-.contactLink { min-height: 42px; gap: 7px; border: 1px solid var(--color-blue); padding-inline: 12px; color: var(--color-blue); }
+.contactLink { min-height: 42px; gap: 7px; border: 1px solid var(--color-blue); border-radius: 999px; padding-inline: 12px; color: var(--color-blue); }
 .contactLink::after { display: none; }
 .contactLink:hover { background: var(--color-blue); color: #fff; }
 .contactLink svg { width: 12px; height: 12px; }
@@ -37,11 +37,11 @@
 .search input { width: 72px; border: 0; outline: 0; background: transparent; color: #080808; font: 500 0.78rem var(--font-body); transition: width 180ms ease; }
 .search input:focus { width: 125px; }
 .search input::placeholder { color: #777; }
-.search button { display: grid; width: 32px; height: 34px; place-items: center; border: 0; background: transparent; color: var(--color-navy); }
+.search button { display: grid; width: 32px; height: 34px; place-items: center; border: 0; border-radius: 50%; background: transparent; color: var(--color-navy); }
 .search button svg { width: 14px; height: 14px; }
-.burger { display: none; border: 1px solid var(--color-line); padding: 10px; background: transparent; color: #080808; }
+.burger { display: none; border: 1px solid var(--color-line); border-radius: 50%; padding: 10px; background: transparent; color: #080808; }
 .burger svg { display: block; width: 19px; height: 19px; }
-.languageToggle { display: inline-flex; min-height: 42px; align-items: center; justify-content: center; gap: 8px; border: 1px solid #b9c5cc; padding: 0 12px; background: #f3f6f8; color: var(--color-navy); font: 700 0.82rem/1 var(--font-body); white-space: nowrap; transition: background 160ms ease, color 160ms ease, border-color 160ms ease; }
+.languageToggle { display: inline-flex; min-height: 42px; align-items: center; justify-content: center; gap: 8px; border: 1px solid #b9c5cc; border-radius: 999px; padding: 0 12px; background: #f3f6f8; color: var(--color-navy); font: 700 0.82rem/1 var(--font-body); white-space: nowrap; transition: background 160ms ease, color 160ms ease, border-color 160ms ease; }
 .languageToggle:hover { border-color: var(--color-navy); background: var(--color-navy); color: #fff; }
 .languageToggle svg { width: 16px; height: 16px; }
 :global(:dir(rtl)) .link::after { transform-origin: right; }

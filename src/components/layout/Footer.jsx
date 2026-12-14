@@ -3,6 +3,7 @@ import { Link } from "react-router-dom";
 import { COMPANY } from "@/data/company";
 import { MAIN_PRODUCTS } from "@/data/products";
 import { useLanguage } from "@/context/LanguageContext";
+import { getTelephoneHref, getWhatsAppHref } from "@/components/common/contactLinks";
 import styles from "./Footer.module.css";
 
 export default function Footer() {
@@ -24,6 +25,7 @@ export default function Footer() {
         <section>
           <h3>{t("Explore")}</h3>
           <Link to="/about">{t("About us")}</Link>
+          <Link to="/manufacturing">{t("Manufacturing")}</Link>
           <Link to="/projects">{t("Projects")}</Link>
           <Link to="/clients">{t("Clients")}</Link>
           <Link to="/career">{t("Careers")}</Link>
@@ -38,12 +40,15 @@ export default function Footer() {
         <section className={styles.address}>
           <h3>{t("Head office")}</h3>
           <p>{t(COMPANY.address)}</p>
-          <p>{t("C.R.")} {COMPANY.crNumber}<br />{t("VAT")} {COMPANY.vatNumber}</p>
+          <a href={`mailto:${COMPANY.email}`}>{COMPANY.email}</a>
+          <a href={getTelephoneHref(COMPANY.phoneNumber)}>{COMPANY.phoneNumber}</a>
+          <a href={getWhatsAppHref(COMPANY.phoneNumber)} target="_blank" rel="noopener noreferrer">{t("WhatsApp")}</a>
+          <p>{t("Commercial registration")}: {COMPANY.crNumber}</p>
         </section>
       </div>
       <div className={`container ${styles.legal}`}>
         <span>© {new Date().getFullYear()} {t(COMPANY.fullName)}</span>
-        <span>{t("Tarut")}, {t("Kingdom of Saudi Arabia")}</span>
+        <span>{t("Serving the MENA Region")}</span>
         <a href="#top" onClick={(event) => { event.preventDefault(); window.scrollTo({ top: 0, behavior: "smooth" }); }}>{t("Back to top")} ↑</a>
       </div>
     </footer>

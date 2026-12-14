@@ -1,0 +1,29 @@
+.intro { display: grid; grid-template-columns: 0.6fr 1fr; gap: 50px; padding-block: clamp(56px, 7vw, 96px); }
+.intro .eyebrow { margin-top: 10px; }
+.intro .lead { max-width: 760px; margin: 0; color: #242424; }
+.catalog { background: #fff; padding-top: 10px; }
+.category { border-bottom: 1px solid var(--color-line); padding-block: clamp(38px, 6vw, 72px); }
+.categoryHeading { display: grid; grid-template-columns: 0.6fr 1fr; align-items: end; gap: 50px; margin-bottom: 28px; }
+.categoryHeading h2 { margin: 0; color: var(--color-blue); font-size: clamp(1.8rem, 3vw, 2.6rem); }
+.cardGrid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+.card { border: 1px solid var(--color-line); background: #fff; }
+.image { position: relative; display: block; aspect-ratio: 4 / 3; overflow: hidden; background: var(--color-blue-soft); }
+.image img { display: block; width: 100%; height: 100%; object-fit: contain; }
+.image > span { position: absolute; inset-inline-end: 0; bottom: 0; padding: 14px 18px; background: #fff; color: #080808; font-size: 0.65rem; }
+.cardCopy { min-height: 210px; display: flex; flex-direction: column; align-items: flex-start; padding: 24px; }
+.cardCopy h3 { margin: 0 0 12px; color: var(--color-blue); font-size: clamp(1.15rem, 1.8vw, 1.55rem); }
+.cardCopy p { margin: 0 0 22px; color: #4b4f53; font-size: 0.95rem; line-height: 1.7; }
+.cardCopy .text-link { margin-top: auto; }
+.cta { padding-block: clamp(55px, 6vw, 78px); background: var(--color-navy); color: #fff; }
+.cta .eyebrow { color: #aaa; }
+.cta h2 { max-width: 720px; margin-bottom: 24px; font-size: clamp(1.8rem, 3vw, 2.5rem); }
+
+@media (max-width: 850px) {
+  .cardGrid { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 700px) {
+  .intro { grid-template-columns: 1fr; gap: 14px; }
+  .categoryHeading { grid-template-columns: 1fr; gap: 8px; }
+  .cardGrid { grid-template-columns: 1fr; }
+  .cardCopy { min-height: 180px; }
+}

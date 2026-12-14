@@ -1,0 +1,83 @@
+{
+  "input_name": "JavaScript/TypeScript dependency updates",
+  "analysis_method": "npm-check-updates",
+  "status": "success",
+  "result": {
+    "finding": "11 dependency update(s) available",
+    "confidence": "high",
+    "evidence": [
+      "/Users/nehakhan/Downloads/arabian-steel-website/.github/modernize/.memory/runs/20261214120818/javascript/js-assessment-report.md"
+    ],
+    "values": [
+      {
+        "category": "Updates",
+        "package": "eslint-plugin-react",
+        "current": "^7.37.2",
+        "latest": "^7.37.5"
+      },
+      {
+        "category": "Updates",
+        "package": "lucide-react",
+        "current": "^1.78.0",
+        "latest": "^1.91.0"
+      },
+      {
+        "category": "Updates",
+        "package": "@eslint/js",
+        "current": "^9.15.0",
+        "latest": "^10.0.1"
+      },
+      {
+        "category": "Updates",
+        "package": "@vitejs/plugin-react",
+        "current": "^4.3.4",
+        "latest": "^6.3.1"
+      },
+      {
+        "category": "Updates",
+        "package": "eslint",
+        "current": "^9.15.0",
+        "latest": "^10.17.0"
+      },
+      {
+        "category": "Updates",
+        "package": "eslint-plugin-react-hooks",
+        "current": "^5.0.0",
+        "latest": "^7.1.1"
+      },
+      {
+        "category": "Updates",
+        "package": "globals",
+        "current": "^15.12.0",
+        "latest": "^17.15.0"
+      },
+      {
+        "category": "Updates",
+        "package": "react",
+        "current": "^18.3.1",
+        "latest": "^19.3.1"
+      },
+      {
+        "category": "Updates",
+        "package": "react-dom",
+        "current": "^18.3.1",
+        "latest": "^19.3.1"
+      },
+      {
+        "category": "Updates",
+        "package": "react-router-dom",
+        "current": "^6.28.0",
+        "latest": "^7.18.7"
+      },
+      {
+        "category": "Updates",
+        "package": "vite",
+        "current": "^5.4.11",
+        "latest": "^8.4.3"
+      }
+    ]
+  },
+  "execution_time_seconds": 0,
+  "timestamp": "2026-12-14T12:09:14.230Z",
+  "run_id": "20261214120818"
+}

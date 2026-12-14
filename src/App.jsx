@@ -5,6 +5,7 @@ import Layout from "@/components/layout/Layout";
 const Home = lazy(() => import("@/pages/Home"));
 const About = lazy(() => import("@/pages/About"));
 const Products = lazy(() => import("@/pages/Products"));
+const Manufacturing = lazy(() => import("@/pages/Manufacturing"));
 const ProductDetail = lazy(() => import("@/pages/ProductDetail"));
 const Projects = lazy(() => import("@/pages/Projects"));
 const Clients = lazy(() => import("@/pages/Clients"));
@@ -21,6 +22,7 @@ export default function App() {
         <Route path="about/:tab?" element={<About />} />
         <Route path="products" element={<Products />} />
         <Route path="products/:productId" element={<ProductDetail />} />
+        <Route path="manufacturing" element={<Manufacturing />} />
         <Route path="projects" element={<Projects />} />
         <Route path="clients" element={<Clients />} />
         <Route path="career" element={<Career />} />
