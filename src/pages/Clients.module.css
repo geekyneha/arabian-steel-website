@@ -2,10 +2,10 @@
 .intro h2 { max-width: 720px; margin: 0; color: var(--color-blue); font-size: clamp(2rem, 3.2vw, 3rem); }
 .intro .lead { align-self: center; margin: 0; color: #333; }
 .clients { background: var(--color-blue-soft); }
-.logoGrid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
-.logoCard { display: grid; min-width: 0; min-height: 150px; grid-template-rows: minmax(0, 1fr) auto; place-items: center; border: 1px solid var(--color-line); border-radius: 8px; padding: 14px 18px 12px; background: #fff; box-shadow: 0 8px 22px rgb(31 78 121 / 5%); }
-.logoFrame { display: grid; width: 100%; min-height: 86px; place-items: center; border-radius: 4px; background: #fff; }
-.logoFrame img { display: block; width: 100%; max-width: 210px; height: 76px; object-fit: contain; }
+.logoGrid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.logoCard { display: grid; min-width: 0; min-height: 174px; grid-template-rows: minmax(112px, 1fr) auto; place-items: center; border: 1px solid var(--color-line); border-radius: 8px; padding: 16px 20px 14px; background: #fff; box-shadow: 0 8px 22px rgb(31 78 121 / 5%); }
+.logoFrame { display: grid; width: 100%; min-height: 112px; place-items: center; border-radius: 4px; padding: 8px; background: #fff; }
+.logoFrame img { display: block; width: auto; height: auto; max-width: min(100%, 240px); max-height: 94px; object-fit: contain; }
 .darkLogoFrame { background: #102b3c; }
 .logoCard span { width: 100%; border-top: 1px solid var(--color-line); padding-top: 7px; color: #66737c; text-align: center; font-size: 0.62rem; font-weight: 600; letter-spacing: 0.04em; }
 .industries { background: #fff; }
@@ -20,11 +20,17 @@
 @media (max-width: 700px) {
   .intro { grid-template-columns: 1fr; gap: 22px; }
   .logoGrid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .logoCard { min-height: 130px; }
+  .logoCard { min-height: 158px; grid-template-rows: minmax(96px, 1fr) auto; }
+  .logoFrame { min-height: 96px; }
+  .logoFrame img { max-height: 82px; }
 }
 @media (max-width: 430px) {
   .logoGrid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .logoCard { min-height: 132px; padding-inline: 10px; }
-  .logoFrame { min-height: 76px; }
-  .logoFrame img { height: 66px; }
+  .logoCard { min-height: 158px; padding-inline: 10px; }
+}
+@media (max-width: 360px) {
+  .logoGrid { grid-template-columns: 1fr; }
+  .logoCard { min-height: 168px; padding-inline: 18px; }
+  .logoFrame { min-height: 112px; }
+  .logoFrame img { max-height: 94px; }
 }

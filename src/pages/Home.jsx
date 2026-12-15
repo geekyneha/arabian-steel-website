@@ -107,7 +107,7 @@ export default function Home() {
               {[0, 1].map((group) => (
                 <div className={styles.clientLogoGroup} key={group}>
                   {CLIENT_LOGOS.map((client) => (
-                    <div className={styles.clientLogo} key={client.name}>
+                    <div className={`${styles.clientLogo} ${client.name === "Larsen & Toubro" ? styles.darkClientLogo : ""}`} key={client.name}>
                       <img src={client.src} alt="" loading="lazy" />
                     </div>
                   ))}
