@@ -49,6 +49,7 @@
 .technicalLayout { display: grid; grid-template-columns: minmax(260px, 0.72fr) minmax(0, 1.35fr); gap: clamp(35px, 7vw, 92px); align-items: start; }
 .technicalImage { position: sticky; top: 112px; }
 .technicalImage img { width: 100%; aspect-ratio: 0.9; object-fit: cover; }
+.technicalImage .workshopVideo { display: block; width: auto; max-width: 100%; height: min(72vh, 560px); aspect-ratio: 464 / 832; margin-inline: auto; background: #102b3c; object-fit: contain; }
 .technicalImage span { display: block; margin-top: 10px; color: var(--color-muted); font-size: 0.65rem; }
 .technicalItem { border-top: 1px solid var(--color-line); }
 .technicalItem:last-child { border-bottom: 1px solid var(--color-line); }
@@ -81,6 +82,7 @@
   .technicalLayout { grid-template-columns: 1fr; }
   .technicalImage { position: static; }
   .technicalImage img { max-height: 390px; aspect-ratio: 1.5; }
+  .technicalImage .workshopVideo { height: min(72vh, 500px); }
 }
 @media (max-width: 650px) {
   .introduction, .market > div { grid-template-columns: 1fr; gap: 24px; }

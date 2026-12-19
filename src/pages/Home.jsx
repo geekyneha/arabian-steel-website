@@ -4,7 +4,7 @@ import { Link } from "react-router-dom";
 import Hero from "@/components/home/Hero";
 import { COMPANY, VISION_MISSION } from "@/data/company";
 import { MAIN_PRODUCTS } from "@/data/products";
-import { CLIENT_LOGOS, IMAGES, PRODUCT_IMAGES } from "@/data/imagery";
+import { CLIENT_LOGOS, PRODUCT_IMAGES } from "@/data/imagery";
 import { useLanguage } from "@/context/LanguageContext";
 import useDocumentTitle from "@/hooks/useDocumentTitle";
 import styles from "./Home.module.css";
@@ -230,12 +230,17 @@ export default function Home() {
           </div>
           <div className={styles.technicalLayout}>
             <div className={styles.technicalImage}>
-              <img
-                src={IMAGES.engineering}
-                alt={t("Representative industrial engineering image")}
-                loading="lazy"
-              />
-              <span>{t("Representative imagery")}</span>
+              <video
+                className={styles.workshopVideo}
+                controls
+                playsInline
+                preload="metadata"
+                aria-label={t("Workshop video")}
+              >
+                <source src="/videos/workshop.mp4" type="video/mp4" />
+                {t("Your browser does not support video playback.")}
+              </video>
+              <span>{t("Workshop footage")}</span>
             </div>
             <div>
               {MAIN_PRODUCTS.map((product) => (
