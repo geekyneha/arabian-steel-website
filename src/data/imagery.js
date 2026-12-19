@@ -1,11 +1,12 @@
 export const IMAGES = {
   hero: "/images/banners/hero-industrial.jpg",
-  workshop: "/images/banners/workshop-engineering.jpg",
+  workshop: "/images/banners/about-arabian-steel.png",
   engineering: "/images/banners/steel-facility.jpg",
-  structure: "/images/banners/steel-construction.jpg",
+  structure: "/images/banners/industrial-capabilities.png",
   tanks: "/images/banners/storage-tanks.jpg",
-  process: "/images/banners/process-engineering.jpg",
-  maintenance: "/images/banners/maintenance.jpg",
+  clients: "/images/banners/client-banner.png",
+  project: "/images/banners/project.png",
+  career: "/images/banners/careers.png",
 };
 
 export const MANUFACTURING_IMAGES = {
@@ -24,7 +25,7 @@ export const PRODUCT_IMAGES = {
   tanks: "/manufacturing/atmospheric-tanks.jpg",
   skids: "/manufacturing/metering-skids.jpg",
   "process-equipment": "/manufacturing/pressure-vessels.jpg",
-  "weld-overlay": "/manufacturing/pressure-vessels.jpg",
+  "weld-overlay": "/manufacturing/weld-overlay.png",
   "plant-maintenance": "/images/fabrication-shop.jpg",
   ...MANUFACTURING_IMAGES,
 };
